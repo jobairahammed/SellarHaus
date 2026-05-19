@@ -1,61 +1,251 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+    <img src="public/images/logo.png" width="120" alt="SellarHaus Logo">
 </p>
 
-## About Laravel
+<h1 align="center">SellarHaus</h1>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p align="center">
+    A Laravel-based web application project.
+</p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+# 📌 Requirements
 
-## Learning Laravel
+Before running this project, make sure the following software is installed on your machine:
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Required Software
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- PHP >= 8.x
+- Composer
+- MySQL / MariaDB
+- XAMPP (Recommended)
+- Git
+- Node.js & NPM (Optional for frontend assets)
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+# ⚙️ Installation Process
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Step 1: Install XAMPP
 
-### Premium Partners
+Download and install XAMPP from:
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development/)**
-- **[Active Logic](https://activelogic.com)**
+- https://www.apachefriends.org/
 
-## Contributing
+After installation:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- Start **Apache**
+- Start **MySQL**
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Step 2: Install Composer
 
-## Security Vulnerabilities
+Download Composer from:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- https://getcomposer.org/
 
-## License
+Verify installation:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+composer -V
+```
+
+---
+
+## Step 3: Install Git
+
+Download Git from:
+
+- https://git-scm.com/
+
+Verify installation:
+
+```bash
+git --version
+```
+
+---
+
+# 📥 Clone the Project
+
+Open terminal / CMD and go to your `htdocs` directory:
+
+```bash
+cd C:\xampp\htdocs
+```
+
+Now clone the repository:
+
+```bash
+git clone https://github.com/your-username/sellarhaus.git
+```
+
+Then move into the project folder:
+
+```bash
+cd sellarhaus
+```
+
+---
+
+# 📦 Install Laravel Dependencies
+
+Run the following command:
+
+```bash
+composer install
+```
+
+If the project uses frontend assets:
+
+```bash
+npm install
+```
+
+---
+
+# 🔑 Environment Setup
+
+Copy `.env.example` file:
+
+```bash
+copy .env.example .env
+```
+
+Generate application key:
+
+```bash
+php artisan key:generate
+```
+
+---
+
+# 🗄️ Database Setup
+
+1. Create a database in phpMyAdmin
+2. Open `.env`
+3. Update database credentials:
+
+```env
+DB_DATABASE=macs_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Run migration:
+
+```bash
+php artisan migrate
+```
+
+---
+
+# 🚀 Run the Project
+
+Since the project is inside `htdocs`, you can run the project in 2 ways.
+
+---
+
+# ✅ Way 1: Using Laravel Artisan Server
+
+Run:
+
+```bash
+php artisan serve
+```
+
+Then open:
+
+```text
+http://127.0.0.1:8000
+```
+
+---
+
+# ✅ Way 2: Using XAMPP Localhost
+
+Make sure Apache & MySQL are running in XAMPP.
+
+Then open:
+
+```text
+http://localhost/sellarhaus/public
+```
+
+---
+
+# 📁 Project Structure
+
+```text
+sellarhaus/
+│
+├── app/
+├── bootstrap/
+├── config/
+├── database/
+├── public/
+├── resources/
+├── routes/
+├── storage/
+└── tests/
+```
+
+---
+
+# 🛠️ Useful Laravel Commands
+
+## Run Server
+
+```bash
+php artisan serve
+```
+
+## Run Migration
+
+```bash
+php artisan migrate
+```
+
+## Clear Cache
+
+```bash
+php artisan optimize:clear
+```
+
+## Create Controller
+
+```bash
+php artisan make:controller ControllerName
+```
+
+---
+
+# 📖 About Laravel
+
+Laravel is a powerful PHP framework with elegant syntax and developer-friendly tools for building modern web applications.
+
+Official Documentation:
+
+- https://laravel.com/docs
+
+---
+
+# 👨‍💻 Developed By
+
+**Jobair Ahammed Tusher**
+
+---
+
+# 📄 License
+
+This project is licensed for educational and personal use only.
+
+You are allowed to:
+- Use
+- Modify
+- Share
+- Distribute
+
+But commercial use of this project or its source code is strictly prohibited without permission from the author.
